@@ -32,10 +32,9 @@ export default defineUserConfig({
         path: "/", 
         title: "公告 ",
         content: `
-				<h3>2026年1月20日更新</h3>
+				<h3>2026年11月30日更新</h3>
 				<p> 
-				本站所有原创内容（包括但不限于文章、教程、图片、排版设计）仅供个人学习与参考。<br/>
-				未经作者明确书面许可，禁止任何形式的：
+				本站征集跨性别相关医疗资源，帮助大家去开证和手术等相关内容。
         <ul>
         <li>转载</li>
         <li>摘编</li>
@@ -45,13 +44,8 @@ export default defineUserConfig({
         </ul>
 				违者保留追究法律责任的权利。
 				</p>
-        <p>本站招募作者完善其他方向的教程，例如：</p>
-          <ul>
-          <li>前端</li>
-          <li>后端</li>
-          <li>游戏开发</li>
-          </ul>
-        <p>投稿详情请点击以下按钮：</p>
+
+        <p>投稿征集请点击以下按钮：</p>
         `,
         showOnce: false,
         fullscreen: false,

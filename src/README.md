@@ -29,22 +29,41 @@ actions:
     link: 'https://www.cnblogs.com/tiangesec'
 
 highlights:
-  - header: 涵盖教程内容如下
+  - header: 我的媒体账号
     bgImage: /assets/image/bg-cover-light.webp
     bgImageDark: /assets/image/bg-cover-dark.webp
     bgImageStyle:
       background-repeat: repeat
       background-size: initial
     features:
-      - title: 停更的教程
-        icon: /assets/icon/linux.svg
-        details: 放弃更新的IT技术教程
-        link: /Linux/
+      - title: 抖音
+        icon: /assets/icon/抖音.svg
+        details: 点击进入主页
+        link: https://v.douyin.com/8kjnlHwpPgo/
 
+      - title: 哔哩哔哩
+        icon: /assets/icon/哔哩哔哩.svg
+        details: 点击进入主页
+        link: https://space.bilibili.com/617633317
 
+      - title: Youtube
+        icon: /assets/icon/youtube.svg
+        details: 点击进入主页
+        link: https://www.youtube.com/@XiaoQingYao
 
-  - header: 逆向安全专区
-    description: Android逆向、游戏逆向、PC逆向、病毒分析
+      - title: 小黑盒
+        icon: /assets/icon/小黑盒.svg
+        details: 点击进入主页
+        link: https://xiaoheihe.cn/app/user/profile/28780634
+
+      - title: 推特
+        icon: /assets/icon/推特.svg
+        details: 点击进入主页
+        link: https://x.com/tiangesec?t=9Gj9H_coiTa26doy0f_Niw&s=09
+				
+
+  - header: 停更的教程
+    description: 放弃更新的IT技术教程
     image: /assets/image/layout.svg
     bgImage: https://theme-hope-assets.vuejs.press/bg/5-light.svg
     bgImageDark: https://theme-hope-assets.vuejs.press/bg/5-dark.svg
@@ -52,19 +71,13 @@ highlights:
 
       - title: Android逆向
         icon: /assets/icon/android.svg
-        details: 揭秘Android奥秘，守护应用安全，逆向分析专家。
+        details: 放弃更新的IT技术教程
         link: /AndroidReverse/
-
-      - title: 游戏逆向
-        icon: /assets/icon/Game.svg
-        details: 破解游戏秘技，守护公平竞技，游戏逆向先锋。
-        link: /GameReverse/
-
-      - title: PC逆向与病毒分析
-        icon: /assets/icon/SRC.svg
-        details: 深挖软件核心，解锁隐藏功能，PC逆向揭秘。
-        link: /PCReverse/
-
+				
+      - title: Linux
+        icon: /assets/icon/linux.svg
+        details: 放弃更新的IT技术教程
+        link: /Linux/
 
 
 copyright: false
