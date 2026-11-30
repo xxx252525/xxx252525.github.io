@@ -10,8 +10,7 @@ name: 小青瑶🍥🏳️‍⚧️
 avatar: /作者.png
 
 titles:
-  - 这里有大量的IT技术教程
-  - 内容新颖，但是已暂停更新，没有收益
+  - 。。。。。。
 
 
 footer: false
