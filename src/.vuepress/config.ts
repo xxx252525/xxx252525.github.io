@@ -9,8 +9,8 @@ import { headersPlugin } from '@mdit-vue/plugin-headers';
 export default defineUserConfig({
   base: "/",
   lang: "zh-CN",
-  title: "小青瑶的书屋",
-  description: "小青瑶的书屋包含大量的IT教程",
+  title: "天韵阁",
+  description: "青瑶的个人网站",
   pageInfo: true,
   // pageinfo: ["Author", "Date", "Category", "Original", "Tag", "ReadingTime", "Word","PageView"],
   theme,
