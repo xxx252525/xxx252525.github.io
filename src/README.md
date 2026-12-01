@@ -8,10 +8,10 @@ bgImage: /assets/image/background-light.webp
 bgImageDark: /assets/image/background-dark.webp
 bgImageStyle:
   background-attachment: fixed
-heroText: 小青瑶
+heroText: 青瑶
 tagline: 
-  - "大家好！我是小青瑶🏳️‍⚧️！"
-  - "03年的社会牛马 | 167cm/58kg | MTF(跨性别女性) | 疑似CPTSD | 废物IT人 | 泛性恋 | 想变得好看可爱漂亮 | 不od不自残"
+  - "大家好！我是青瑶🏳️‍⚧️"
+  - "167cm/58kg, MTF(跨性别女性), 疑似CPTSD, 泛性恋"
   - "我会做什么，啥也不会，AI梭哈代码，GitHub数格子。"
 actions:
   - text: 我的博客
@@ -21,9 +21,6 @@ actions:
 
   - text: Github
     link: 'https://github.com/xxx252525'
-
-  - text: 哔哩哔哩
-    link: 'https://space.bilibili.com/617633317/?spm_id_from=333.999.0.0'
 	
   - text: 博客园
     link: 'https://www.cnblogs.com/tiangesec'
