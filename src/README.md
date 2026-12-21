@@ -3,7 +3,7 @@ home: true
 icon: home
 title: 首页
 heroImage: /作者.png
-heroImageDark: /作者.png
+heroImageDark: /花嫁.png
 bgImage: /assets/image/background-light.webp
 bgImageDark: /assets/image/background-dark.webp
 bgImageStyle:
