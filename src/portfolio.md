@@ -5,7 +5,7 @@ title: 关于我
 icon: /assets/icon/自我介绍.svg
 bgImage: /assets/image/background-light.webp
 bgImageDark: /assets/image/background-dark.webp
-welcome: 👋 2026全网粉丝数量12000+，社区成员数量100+，持续关注小青瑶🍥🏳️‍⚧️。
+welcome: 👋 2026全网粉丝数量14000+，社区成员数量100+，持续关注小青瑶🍥🏳️‍⚧️。
 name: 小青瑶🍥🏳️‍⚧️
 avatar: /作者.png
 
