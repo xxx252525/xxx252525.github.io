@@ -42,6 +42,10 @@ footer: false
 - `微信视频号`：孤睾少女小青瑶【在更新】
 - `百度贴吧`：村姑小青瑶【隐身】[点击进入](https://tieba.baidu.com/home/main?id=tb.1.c1404324.mGZJaXzqZD-PLrFPbjfBIw&fr=personalize_page)
 
+## 游戏好友
+- `Steam`：[小青瑶](https://steamcommunity.com/profiles/76561199209243755/)
+
+
 
 ## 我的店铺
 - `咸鱼`:青瑶爱吃糖【店铺营业中】[点击进入](https://m.tb.cn/h.SwPmhFV?tk=JKw7fmJbwsb)
