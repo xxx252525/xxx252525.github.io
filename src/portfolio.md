@@ -7,7 +7,7 @@ bgImage: /assets/image/background-light.webp
 bgImageDark: /assets/image/background-dark.webp
 welcome: 👋 2026全网粉丝数量14000+，社区成员数量100+，持续关注小青瑶🍥🏳️‍⚧️。
 name: 小青瑶🍥🏳️‍⚧️
-avatar: /作者.png
+avatar: /本命年.png
 
 titles:
   - "03年的社会牛马"
@@ -27,10 +27,10 @@ footer: false
 - `推特𝕏`：XiaoQingYao🍥【在更新】[点击进入](https://x.com/tiangesec?t=9Gj9H_coiTa26doy0f_Niw&s=09)
 - `哔哩哔哩`：村姑小青瑶 【在更新】[点击进入](https://space.bilibili.com/617633317)
 - `小黑盒`：青瑶 【在更新】[点击进入](https://xiaoheihe.cn/app/user/profile/28780634)
-- `抖音`：四川小青瑶【新账号】[点击进入](https://v.douyin.com/8kjnlHwpPgo/)
+- `抖音`：四川小青瑶【在更新】[点击进入](https://v.douyin.com/8kjnlHwpPgo/)
 - `YouTube`：XiaoQingYao🍥【在更新】[点击进入](https://www.youtube.com/@XiaoQingYao)
 - `知乎`：小青瑶【隐身】[点击进入](https://www.zhihu.com/people/1wufzy)
-- `小红书`：天韵阁主-青瑶【隐身】[点击进入](https://www.xiaohongshu.com/user/profile/5e76f0a50000000001009f1e)
+- `小红书`：天韵阁主-青瑶【在更新】[点击进入](https://www.xiaohongshu.com/user/profile/5e76f0a50000000001009f1e)
 - `博客园`：小青瑶 【隐身】[点击进入](https://www.cnblogs.com/tiangesec)
 - `Github`：小青瑶🍥🏳️‍⚧️️ 【隐身】[点击进入](https://github.com/xxx252525)
 - `CSDN`：天阁创客official 【隐身】[点击进入](https://blog.csdn.net/qq_64349036)
@@ -42,9 +42,9 @@ footer: false
 - `微信视频号`：孤睾少女小青瑶【在更新】
 - `百度贴吧`：村姑小青瑶【隐身】[点击进入](https://tieba.baidu.com/home/main?id=tb.1.c1404324.mGZJaXzqZD-PLrFPbjfBIw&fr=personalize_page)
 
-## 游戏好友
+## 好友位
 - `Steam`：[小青瑶](https://steamcommunity.com/profiles/76561199209243755/)
-
+- `QQ或微信或TG`：有门槛费，100红包，或者直播间上舰长，哔哩哔哩可选择充电或者舰长
 
 
 ## 我的店铺
