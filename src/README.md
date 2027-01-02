@@ -78,7 +78,7 @@ highlights:
 
 
 copyright: false
-footer: Copyright © 2024-2026 <a href="https://github.com/xxx252525" target="_blank">小青瑶🍥🏳️‍⚧️</a>
+footer: Copyright © 2024-2027 <a href="https://github.com/xxx252525" target="_blank">小青瑶🍥🏳️‍⚧️</a>
 license: "All Rights Reserved"
 ---
 

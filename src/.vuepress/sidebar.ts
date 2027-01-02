@@ -25,6 +25,10 @@ export default sidebar({
 		icon: "/assets/icon/鱼板.svg", link: "/Blog/", children: "structure",
 	},
 	{
+		text: "本真", prefix: "BenZhenApp/", collapsible: true, 
+		icon: "/benzhen.png", link: "/BenZhenApp/", children: "structure",
+	},
+	{
 	  text: "Linux教程", prefix: "Linux/", collapsible: true, 
 	  icon: "/assets/icon/linux.svg", link: "/Linux/", children: "structure",
 	},

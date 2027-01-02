@@ -9,6 +9,11 @@ export default navbar([
 		link: "/Blog/",
 	},
   {
+    text: "本真",
+		icon: "/benzhen.png",
+		link: "/BenZhenApp/",
+  },
+  {
     text: "停更的教程",
     icon: "book",
     children: [
@@ -16,5 +21,6 @@ export default navbar([
 			{ text: "Linux", icon: '/assets/icon/linux.svg', link: "/Linux/" },
     ],
   },
+
 
 ]);
